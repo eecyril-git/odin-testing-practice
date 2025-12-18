@@ -26,3 +26,12 @@ test("caesar cipher", () => {
   expect(tests.caesarCipher("heLLo", 3)).toBe("khOOr");
   expect(tests.caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
 });
+
+test("analyze function", () => {
+  expect(tests.analyzeArray([1, 8, 3, 4, 2, 6])).toStrictEqual({
+    average: 4,
+    min: 1,
+    max: 8,
+    length: 6,
+  });
+});

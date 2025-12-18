@@ -54,6 +54,18 @@ class odinTest {
     }
     return newWord;
   }
+  analyzeArray(array) {
+    return {
+      average:
+        array.reduce(
+          (accumulator, currentValue) => accumulator + currentValue,
+          0
+        ) / array.length,
+      min: Math.min(...array),
+      max: Math.max(...array),
+      length: array.length,
+    };
+  }
 }
 
 export { odinTest };
